@@ -1,0 +1,41 @@
+# Diabetes Prediction
+
+Diabetes is a common condition leading to worse health outcomes and higher costs on medical providers. Based on prior health records, hospitals and medical providers can benefit from individual patients being flagged for diabetes risk based on known correlations in health metrics.
+
+Can diabetes be accurately predicted through electronic health records?
+
+### Baseline:
+
+91.5% of the individuals in the dataset do not have diabetes. Therefore the baseline if the model predicts all individuals do not have diabetes would be 91.5% accurate.
+
+## Dataset
+
+The dataset is from [Kaggle](https://www.kaggle.com/datasets/iammustafatz/diabetes-prediction-dataset/), with 100,000 rows.
+
+| Features | Description | Values/Range |
+|----|----|----|
+| gender | Biological sex | male, female, other |
+| age | Age of the individual | 0-80 |
+| hypertension | Whether blood pressure is persistently elevated | 0: No hypertension, 1: Hypertension |
+| heart_disease | Whether the individual has a type of heart disease | 0: No heart disease, 1: Heart disease |
+| smoking_history | Whether the individual is currently or has a history of smoking | Never, not current, former, current, ever, no info |
+| bmi | Body mass index | 10-95.7 |
+| HbA1c_level | Hemoglobin A1c. Measure of average blood sugar levels | 3.5-9 |
+| blood_glucose_level | Amount of blood glucose in the bloodstream | 80-300 |
+| diabetes | Target variable. Whether the individual has diabetes. | 0: No diabetes, 1: Diabetes |
+
+Note: smoking_history was not used given the confusing classifications such as `ever` to describe both former or current smokers, with 36% having `no info`.
+
+## Steps:
+
+### Data Cleaning:
+
+The data contained no missing values, however there were duplicates.
+
+### Exploratory Data Analysis:
+
+### Feature Engineering:
+
+### Model Training:
+
+### Evaluation:
