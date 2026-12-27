@@ -30,7 +30,7 @@ Note: smoking_history was not used given the confusing classifications such as `
 
 ### Data Cleaning:
 
-The data contained no missing values, however there were duplicates.
+The data contained no missing values, however there were duplicates. 36% of individuals has `no info` as Smoking history so this column was removed and children under 2 years of age were broken down by month. As none of these individuals has diabetes this was rounded down to the closest year of age.
 
 ### Exploratory Data Analysis:
 
