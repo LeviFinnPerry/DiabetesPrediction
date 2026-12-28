@@ -36,6 +36,7 @@ The data contained no missing values, however there were duplicates. 36% of indi
 Explored feature distributions and relationships using histograms, boxplots and a correlation matrix. Blood glucose and HbA1c levels are the strongest predictors, with age and BMI also showing meaningful positive relationships with diabetes. Hypertension and heart disease were weakly associated, while gender showed negligable relationship.
 
 ### Feature Engineering:
+BMI, HbA1c and blood glucose were grouped into categories matching health guidelines, the one-hot encoded along with gender. BMI and blood glucose were also transformed with `log1p` to compress their ranges (without negative values) and reduce the influence of high values; replacing the original continuous columns. 
 
 ### Model Training:
 
