@@ -33,6 +33,7 @@ Note: smoking_history was not used given the confusing classifications such as `
 The data contained no missing values, however there were duplicates. 36% of individuals has `no info` as Smoking history so this column was removed and children under 2 years of age were broken down by month. As none of these individuals has diabetes this was rounded down to the closest year of age.
 
 ### Exploratory Data Analysis:
+Explored feature distributions and relationships using histograms, boxplots and a correlation matrix. Blood glucose and HbA1c levels are the strongest predictors, with age and BMI also showing meaningful positive relationships with diabetes. Hypertension and heart disease were weakly associated, while gender showed negligable relationship.
 
 ### Feature Engineering:
 
