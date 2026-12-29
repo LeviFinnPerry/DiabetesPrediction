@@ -2,11 +2,12 @@
 
 Diabetes is a common condition leading to worse health outcomes and higher costs on medical providers. Based on prior health records, hospitals and medical providers can benefit from individual patients being flagged for diabetes risk based on known correlations in health metrics.
 
-Can diabetes be accurately predicted through electronic health records?
+*Can diabetes be accurately predicted through electronic health records?*
+In this case not entirely, with an positive recall around 63%. The Decision Tree's non-diabetes recall rounds to 100%, indentifying nearly all actual negative cases.
 
 ### Baseline:
 
-91.5% of the individuals in the dataset do not have diabetes. Therefore the baseline if the model predicts all individuals do not have diabetes would be 91.5% accurate.
+91.5% of the individuals in the dataset do not have diabetes. Therefore the baseline if the model predicts all individuals do not have diabetes would be 91.2% accurate.
 
 ## Dataset
 
@@ -39,5 +40,7 @@ Explored feature distributions and relationships using histograms, boxplots and 
 BMI, HbA1c and blood glucose were grouped into categories matching health guidelines, the one-hot encoded along with gender. BMI and blood glucose were also transformed with `log1p` to compress their ranges (without negative values) and reduce the influence of high values; replacing the original continuous columns. 
 
 ### Model Training:
+The data was split into training and test sets using a stratified 80/20 split. Logistic Regression and K-Nearest Neighbours was trained using scaled features, while the Decision Tree did not require scaling. All three models are evaluated on the same test set.
 
 ### Evaluation:
+The Decision Tree performed best overall, with 96.7% accuracy and a positive class F1 score of 0.77. It correctly identified nearly all non-diabetes cases, while its recall for diabetes cases was 63%. KNN had slightly higher diabetes recall at 65%, and Logistic regression has 95.8% accuracy.
